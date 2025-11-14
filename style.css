@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    width: 100%;
+    min-height: 100%;
+    background-image: url("https://img.pikbest.com/wp/202346/linear-gradient-background-in-3d-rendering_9629376.jpg!w700wp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+
+}
+.wrapper{
+    width: 100%;
+    min-height: 100%;
+    max-width: 20rem;
+    max-height: 30rem;
+    background-color: white;
+    border-radius: 10px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.container .wrapper h1{
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.container .wrapper form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+}
+.container .wrapper .text-field{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.container .wrapper .text-field:nth-child(2){
+    margin-top: 1rem;
+}
+.container .wrapper .text-field input{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid black;
+    padding-bottom: 6px;
+    padding-left: 2rem;
+    width: 100%;
+    position: relative;
+}
+.container .wrapper .text-field div{
+    width: 100%;
+    position: relative;
+}
+.container .wrapper .text-field .inp-icon{
+    position: absolute;
+    top: 0;
+    left: 0;
+
+}
+.container .wrapper  .forget{
+    font-size: 12px;
+    text-align: right;
+    padding: 5px 0px;
+    cursor: pointer;
+
+}
+.container .wrapper button{
+    padding: 8px 20px;
+    background: linear-gradient(to right , skyblue, purple);
+    border: none;
+    color: white;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-top: 2rem;
+    cursor: pointer;
+}
+.container .wrapper .sign-text{
+    font-size: 12px;
+    margin-top: 1rem;
+}
+.container .wrapper .icons{
+    display: flex;
+    gap: 1.4rem;
+    margin-top: 1rem;
+}
+.container .wrapper  .icons  .icon{
+   font-size: 1.4rem;
+   cursor: pointer;
+}
+.container .wrapper .sign-up{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 2rem;
+    gap: 1rem;
+}
+.container .wrapper .sign-up p{
+    color: rgba(0, 0, 0, 0.285);
+    font-size: 14px;
+    font-weight: bold;
+}
+.container .wrapper .sign-up span{
+    color: rgba(0, 0, 0, 0.591);
+    font-size: 14px;
+    cursor: pointer;
+}

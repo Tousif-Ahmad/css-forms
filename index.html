@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Forms</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+  </head>
+  <body>
+    <div class="container">
+      <div class="wrapper">
+        <h1>Login</h1>
+        <form action="">
+            <!-- username -->
+          <div class="text-field">
+            <label for="username">Username</label>
+            <div>
+                <input  id="username" type="text" placeholder="Enter your username" />
+                <i class="ri-user-3-fill inp-icon"></i>
+            </div>
+          </div>
+          <!-- password -->
+          <div class="text-field">
+            <label for="password">Password</label>
+            <div>
+                <input id="password" type="password" placeholder="Enter your Password" />
+                <i class="ri-lock-password-fill inp-icon"></i>
+            </div>
+          </div>
+          <p class="forget">Forget Password</p>
+          <button>Login</button>
+        </form>
+
+        <p class="sign-text">Or Signup Using </p>
+        <div class="icons">
+            <p><i class="ri-facebook-circle-line icon"></i></p>
+            <p><i class="ri-instagram-line icon"></i></p>
+            <p><i class="ri-linkedin-box-fill icon"></i></p>
+        </div>
+
+        <div class="sign-up">
+            <p>Or Sign Up Using</p>
+        <span>SIGN UP</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
